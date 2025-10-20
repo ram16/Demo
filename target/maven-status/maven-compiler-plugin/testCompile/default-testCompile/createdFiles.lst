@@ -1,0 +1,4 @@
+base\BaseTest.class
+runners\TestRunner.class
+stepDefinitions\AddHighestPriceSteps.class
+stepDefinitions\LoginSteps.class

@@ -1,0 +1,5 @@
+pages\InventoryPage.class
+pages\LoginPage.class
+utils\ConfigReader.class
+utils\WebDriverUtils.class
+utils\LocatorReader.class
